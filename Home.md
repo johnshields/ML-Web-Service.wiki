@@ -10,6 +10,8 @@ Welcome to the EMT_PROJECT wiki!
 
 [Simple MNIST convnet](https://keras.io/examples/vision/mnist_convnet/)
 
+[Training and evaluation with the built-in methods][https://www.tensorflow.org/guide/keras/train_and_evaluate]
+
 [Load CSV data](https://www.tensorflow.org/tutorials/load_data/csv)
 
 [How to Save and Load Your Keras Deep Learning Model](https://machinelearningmastery.com/save-load-keras-deep-learning-models/)
