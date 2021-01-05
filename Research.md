@@ -1,5 +1,5 @@
 # Wind Energy
-## How wind energy is created
+## How is wind energy created?
 The sun heats the earth unevenly, and this creates thermal air currents. To achieve equal temperatures around the earth, these air pockets move the about as global wind. The energy that travels in the wind can be captured and converted to provide electricity.
 
 #### Clean and sustainable energy
@@ -40,7 +40,7 @@ The Data Set can be viewed [here](https://raw.githubusercontent.com/ianmcloughli
 [![Neural Network](https://res.cloudinary.com/dxqnb8xjb/image/upload/v1539018324/nn_diagram_d7gs7e.png)](https://www.r-bloggers.com/2018/10/how-to-build-your-own-neural-network-from-scratch-in-r/)
 
 #### What Is a Neural Network?
-It’s a technique for building a computer program that learns from data. It is based very loosely on how we think the human brain works. First, a collection of software “neurons” are created and connected together, allowing them to send messages to each other. Next, the network is asked to solve a problem, which it attempts to do over and over, each time strengthening the connections that lead to success and diminishing those that lead to failure.
+It’s a technique for building a computer program that learns from data. It is based very loosely on how we think the human brain works. First, a collection of software “neurons” is created and connected, allowing them to send messages. Next, the network is asked to solve a problem, which it attempts to do repeatedly, each time strengthening the connections that lead to success and diminishing those that lead to failure.
 
 ### Tensorflow Neural Network
 [![Tensorflow Neural Network](https://i.ibb.co/tDq3Kgp/Tensor-Flow-Neural-Network.jpg)](https://tinyurl.com/y2n58ojj)
