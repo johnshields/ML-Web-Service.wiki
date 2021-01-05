@@ -1,3 +1,4 @@
+# Wind Energy
 ## How wind energy is created
 The sun heats the earth unevenly, and this creates thermal air currents. To achieve equal temperatures around the earth, these air pockets move the about as global wind. The energy that travels in the wind can be captured and converted to provide electricity.
 
@@ -23,7 +24,7 @@ Power curve based on nacelle-measured wind speed (a) and blade pitch angle from 
 ### Why do the turbines not spin at times?
 The most common reason that turbines stop spinning is that the wind is not blowing fast enough.  Most wind turbines need a sustained wind speed of 9 MPH or higher to operate. Technicians will also stop turbines from performing routine maintenance or repairs.
 
-## The Power Production Data Set
+# The Power Production Data Set
 ### Sample of the Data Set
 
 [![DataSet](https://i.ibb.co/Wxx3cYn/Screenshot-2021-01-05-132217.jpg)](https://raw.githubusercontent.com/ianmcloughlin/2020A-machstat-project/master/dataset/powerproduction.csv)
@@ -34,7 +35,7 @@ The most common reason that turbines stop spinning is that the wind is not blowi
 The Data Set can be viewed [here](https://raw.githubusercontent.com/ianmcloughlin/2020A-machstat-project/master/dataset/powerproduction.csv). 
 
 ***
-## Neural Network 
+# Neural Network 
 
 [![Neural Network](https://res.cloudinary.com/dxqnb8xjb/image/upload/v1539018324/nn_diagram_d7gs7e.png)](https://www.r-bloggers.com/2018/10/how-to-build-your-own-neural-network-from-scratch-in-r/)
 
