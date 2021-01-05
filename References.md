@@ -1,3 +1,13 @@
+## Research
+[Seai: Wind Energy ](https://www.seai.ie/technologies/wind-energy/)
+
+[Wind turbine measuring wind speed](https://energysavingtrust.org.uk/sites/default/files/reports/wind%20turbine_measuring%20wind%20speed.pdf)
+
+[Research Gate: Power Curve](https://www.researchgate.net/figure/Power-curve-based-on-nacelle-measured-wind-speed-a-and-blade-pitch-angle-from-a-single_fig3_333091447)
+
+[We Energies: Why do the turbines not spin at times?](https://www.we-energies.com/environmental/winddev_qa.htm#:~:text=The%20most%20common%20reason%20that,perform%20routine%20maintenance%20or%20repairs.)
+
+## Train Model
 [Introduction to Keras for Engineers](https://keras.io/getting_started/intro_to_keras_for_engineers/)
 
 [Keras Explained](https://web.microsoftstream.com/video/bf7aaf56-d65f-47fb-aec9-e0c2af49534a?referrer=https:%2F%2Flearnonline.gmit.ie%2F)
@@ -14,4 +24,11 @@
 
 [Keras Losses](https://keras.io/api/losses/)
 
-[Wind turbine measuring wind speed](https://energysavingtrust.org.uk/sites/default/files/reports/wind%20turbine_measuring%20wind%20speed.pdf)
+[Display Deep Learning Model Training History in Keras](https://machinelearningmastery.com/display-deep-learning-model-training-history-in-keras/)
+
+## Web Service 
+[Flask: A Minimal Application](https://flask.palletsprojects.com/en/1.1.x/quickstart/#a-minimal-application)
+
+[Lab tutorial: Beginning with Flask](https://web.microsoftstream.com/video/05d8b607-56c3-44a8-9539-c940257e43d8?referrer=https:%2F%2Flearnonline.gmit.ie%2F)
+
+[Lab tutorial: Building an API frontend](https://web.microsoftstream.com/video/63704d51-e829-4da9-ab3d-ae73b71ee8f2)
