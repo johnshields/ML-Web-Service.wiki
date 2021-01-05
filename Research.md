@@ -23,4 +23,21 @@ Power curve based on nacelle-measured wind speed (a) and blade pitch angle from 
 ### Why do the turbines not spin at times?
 The most common reason that turbines stop spinning is that the wind is not blowing fast enough.  Most wind turbines need a sustained wind speed of 9 MPH or higher to operate. Technicians will also stop turbines from performing routine maintenance or repairs.
 
+## The Power Production Data Set
+#### Sample of the Data Set
+***
+speed,power <br>
+20.571,103.405 <br>
+20.646,112.362 <br>
+20.671,99.537 <br>
+20.771,96.341 <br>
+20.796,94.216 <br>
+20.871,108.485 <br>
+21.046,99.103 <br>
+21.071,96.348 <br>
+21.121,101.212 <br>
+***
+The Data Set can be viewed [here](https://raw.githubusercontent.com/ianmcloughlin/2020A-machstat-project/master/dataset/powerproduction.csv). 
+
+***
 All References can be found [here](https://github.com/johnshields/EMT_PROJECT/wiki/References).
