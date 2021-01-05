@@ -13,3 +13,5 @@
 [How to Save and Load Your Keras Deep Learning Model](https://machinelearningmastery.com/save-load-keras-deep-learning-models/)
 
 [Keras Losses](https://keras.io/api/losses/)
+
+[Wind turbine measuring wind speed](https://energysavingtrust.org.uk/sites/default/files/reports/wind%20turbine_measuring%20wind%20speed.pdf)
