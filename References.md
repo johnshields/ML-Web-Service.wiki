@@ -24,6 +24,8 @@
 
 [Keras: Simple MNIST convnet](https://keras.io/examples/vision/mnist_convnet/)
 
+[Tensorflow: Adam Optimizer](https://www.tensorflow.org/api_docs/python/tf/keras/optimizers/Adam)
+
 [Tensorflow: Training and evaluation with the built-in methods](https://www.tensorflow.org/guide/keras/train_and_evaluate)
 
 [Tensorflow: Load CSV data](https://www.tensorflow.org/tutorials/load_data/csv)
