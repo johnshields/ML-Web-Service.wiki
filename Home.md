@@ -16,7 +16,32 @@ To enhance your submission, you might consider developing and comparing more tha
 one model. Rest assured, all the above concepts will be explored in lecture videos and
 other materials in the coming semester.
 
-### How to run the web service
+## How to run Jupyter Notebook:
+## From Github
+View the Jupyter Notebook [here](https://github.com/johnshields/EMT_PROJECT/blob/main/project_files/train-model/train-model.ipynb). All the cells should run automatically.
+
+## From Jupyter Notebook
+### Requirements
+* [Python](https://www.python.org/downloads/) 
+  - with [PIP/Anaconda](https://docs.anaconda.com/anaconda/install/)
+* [Jupyter Notebook](https://jupyter.org/install)
+
+##### Install with conda
+```bash
+conda install -c conda-forge notebook
+```
+##### Install with pip
+```bash
+pip install notebook
+```
+##### Run the Jupyter Notebook
+Open the repository directory in Command-Line and enter:
+```bash
+jupyter notebook
+```
+***
+
+## How to run the web service
 
 ```bash
 $ set FLASK_APP=web-service.py 
