@@ -29,7 +29,7 @@ The most common reason that turbines stop spinning is that the wind is not blowi
 [![DataSet](https://i.ibb.co/Wxx3cYn/Screenshot-2021-01-05-132217.jpg)](https://raw.githubusercontent.com/ianmcloughlin/2020A-machstat-project/master/dataset/powerproduction.csv)
 
 #### Data Set Graph
-[![Data Set Graph](https://i.ibb.co/p1QfsPQ/data-plot.jpg)](https://ibb.co/fX9kKS9)
+[![Data Set Graph](https://i.ibb.co/BZ8W4MQ/data-plot.jpg)](https://ibb.co/fX9kKS9)
 
 The Data Set can be viewed [here](https://raw.githubusercontent.com/ianmcloughlin/2020A-machstat-project/master/dataset/powerproduction.csv). 
 
