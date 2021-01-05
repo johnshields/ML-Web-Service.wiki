@@ -6,7 +6,7 @@ A wiki for the main assignment in Emerging Technologies...
 ## Assignment Brief
 * Create a web service that uses machine learning to make predictions based on the data set powerproduction available on Moodle. 
 
-* The goal is to produce a model that accurately predicts wind turbine power output from wind speed values, as in the data set. 
+* Produce a model that accurately predicts wind turbine power output from wind speed values, as in the data set. 
   - Jupyter notebook that trains a model using the data set
 
 * Develop a web service that will respond with predicted power values based on speed values sent as HTTP requests. 
