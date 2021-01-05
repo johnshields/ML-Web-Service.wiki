@@ -14,6 +14,10 @@
 
 [Lab tutorial: Regression in keras](https://web.microsoftstream.com/video/8ceee222-ebdf-4234-b05b-9090155f1747)
 
+[Lab tutorial: Assignment Workshop @ 32:00](https://web.microsoftstream.com/video/ed1d0b97-441b-4e60-9ecf-b2e775d6bb7c)
+
+[Power Production Data Set](https://raw.githubusercontent.com/ianmcloughlin/2020A-machstat-project/master/dataset/powerproduction.csv)
+
 [Keras: Simple MNIST convnet](https://keras.io/examples/vision/mnist_convnet/)
 
 [Tensorflow: Training and evaluation with the built-in methods](https://www.tensorflow.org/guide/keras/train_and_evaluate)
