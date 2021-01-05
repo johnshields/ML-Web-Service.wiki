@@ -4,8 +4,9 @@
 A wiki for the main assignment in Emerging Technologies...
 
 ## Assignment Brief
-* Create a web service that uses machine learning to make predictions based on the powerproduction [Data Set](https://raw.githubusercontent.com/ianmcloughlin/2020A-machstat-project/master/dataset/powerproduction.csv).
-
+### Overview:
+Create a web service that uses machine learning to make predictions based on the powerproduction [Data Set](https://raw.githubusercontent.com/ianmcloughlin/2020A-machstat-project/master/dataset/powerproduction.csv).
+### Requirements:
   - Produce a model that accurately predicts wind turbine power output from wind speed values, as in the data set. 
     - Jupyter notebook that trains a model using the data set
 
@@ -14,8 +15,7 @@ A wiki for the main assignment in Emerging Technologies...
     -  Dockerfile to build and run the web service in a container.
 ***
 
-# How to Run the Project
-
+# Run the Project
 ## How to run Jupyter Notebook:
 ### From Github
 View the Jupyter Notebook [here](https://github.com/johnshields/EMT_PROJECT/blob/main/project_files/train-model/train-model.ipynb). All the cells should run automatically.
