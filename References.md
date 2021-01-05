@@ -8,23 +8,23 @@
 [We Energies: Why do the turbines not spin at times?](https://www.we-energies.com/environmental/winddev_qa.htm#:~:text=The%20most%20common%20reason%20that,perform%20routine%20maintenance%20or%20repairs.)
 
 ## Train Model
-[Introduction to Keras for Engineers](https://keras.io/getting_started/intro_to_keras_for_engineers/)
+[Keras: Introduction to Keras for Engineers](https://keras.io/getting_started/intro_to_keras_for_engineers/)
 
-[Keras Explained](https://web.microsoftstream.com/video/bf7aaf56-d65f-47fb-aec9-e0c2af49534a?referrer=https:%2F%2Flearnonline.gmit.ie%2F)
+[Lab tutorial: Keras Explained](https://web.microsoftstream.com/video/bf7aaf56-d65f-47fb-aec9-e0c2af49534a?referrer=https:%2F%2Flearnonline.gmit.ie%2F)
 
-[How to do Model](https://web.microsoftstream.com/video/8ceee222-ebdf-4234-b05b-9090155f1747)
+[Lab tutorial: Regression in keras](https://web.microsoftstream.com/video/8ceee222-ebdf-4234-b05b-9090155f1747)
 
-[Simple MNIST convnet](https://keras.io/examples/vision/mnist_convnet/)
+[Keras: Simple MNIST convnet](https://keras.io/examples/vision/mnist_convnet/)
 
-[Training and evaluation with the built-in methods](https://www.tensorflow.org/guide/keras/train_and_evaluate)
+[Tensorflow: Training and evaluation with the built-in methods](https://www.tensorflow.org/guide/keras/train_and_evaluate)
 
-[Load CSV data](https://www.tensorflow.org/tutorials/load_data/csv)
+[Tensorflow: Load CSV data](https://www.tensorflow.org/tutorials/load_data/csv)
 
-[How to Save and Load Your Keras Deep Learning Model](https://machinelearningmastery.com/save-load-keras-deep-learning-models/)
+[Machine Learning Mastery: How to Save and Load Your Keras Deep Learning Model](https://machinelearningmastery.com/save-load-keras-deep-learning-models/)
 
-[Keras Losses](https://keras.io/api/losses/)
+[Keras: Keras Losses](https://keras.io/api/losses/)
 
-[Display Deep Learning Model Training History in Keras](https://machinelearningmastery.com/display-deep-learning-model-training-history-in-keras/)
+[Machine Learning Mastery: Display Deep Learning Model Training History in Keras](https://machinelearningmastery.com/display-deep-learning-model-training-history-in-keras/)
 
 ## Web Service 
 [Flask: A Minimal Application](https://flask.palletsprojects.com/en/1.1.x/quickstart/#a-minimal-application)
