@@ -42,6 +42,7 @@ The Data Set can be viewed [here](https://raw.githubusercontent.com/ianmcloughli
 It’s a technique for building a computer program that learns from data. It is based very loosely on how we think the human brain works. First, a collection of software “neurons” are created and connected together, allowing them to send messages to each other. Next, the network is asked to solve a problem, which it attempts to do over and over, each time strengthening the connections that lead to success and diminishing those that lead to failure.
 
 ### Tensorflow Neural Network
-[![Tensorflow Neural Network](https://i.ibb.co/tDq3Kgp/Tensor-Flow-Neural-Network.jpg)](https://playground.tensorflow.org/#activation=tanh&batchSize=10&dataset=circle&regDataset=reg-plane&learningRate=0.03&regularizationRate=0&noise=0&networkShape=4,2&seed=0.41375&showTestData=false&discretize=false&percTrainData=50&x=true&y=true&xTimesY=true&xSquared=true&ySquared=true&cosX=false&sinX=false&cosY=false&sinY=false&collectStats=false&problem=classification&initZero=false&hideText=false)
+[![Tensorflow Neural Network](https://i.ibb.co/tDq3Kgp/Tensor-Flow-Neural-Network.jpg)](https://tinyurl.com/y2n58ojj)
 
+***
 All References can be found [here](https://github.com/johnshields/EMT_PROJECT/wiki/References).
