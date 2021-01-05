@@ -41,6 +41,6 @@
 
 [Lab tutorial: Building an API frontend](https://web.microsoftstream.com/video/63704d51-e829-4da9-ab3d-ae73b71ee8f2)
 
-https://pythonbasics.org/flask-http-methods/
+[Flask: HTTP methods](https://pythonbasics.org/flask-http-methods/)
 
 [KDnuggets: Machine Learniung Web App](https://www.kdnuggets.com/2020/05/build-deploy-machine-learning-web-app.html)
