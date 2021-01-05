@@ -7,6 +7,10 @@
 
 [We Energies: Why do the turbines not spin at times?](https://www.we-energies.com/environmental/winddev_qa.htm#:~:text=The%20most%20common%20reason%20that,perform%20routine%20maintenance%20or%20repairs.)
 
+[Tensorflow Neural Network](https://tinyurl.com/y2n58ojj)
+
+[R-bloggers: How to build your own Neural Network](https://www.r-bloggers.com/2018/10/how-to-build-your-own-neural-network-from-scratch-in-r/)
+
 ## Train Model
 [Keras: Introduction to Keras for Engineers](https://keras.io/getting_started/intro_to_keras_for_engineers/)
 
