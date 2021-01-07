@@ -37,7 +37,7 @@
 [Machine Learning Mastery: Display Deep Learning Model Training History in Keras](https://machinelearningmastery.com/display-deep-learning-model-training-history-in-keras/)
 
 ## Web Service 
-### Flask App
+#### Flask App
 [Flask: A Minimal Application](https://flask.palletsprojects.com/en/1.1.x/quickstart/#a-minimal-application)
 
 [Lab Tutorial: Beginning with Flask](https://web.microsoftstream.com/video/05d8b607-56c3-44a8-9539-c940257e43d8?referrer=https:%2F%2Flearnonline.gmit.ie%2F)
@@ -56,7 +56,7 @@
 
 [Stack Overflow:  Strip out square brackets from a JSON string](https://stackoverflow.com/questions/16615444/take-off-from-json-string)
 
-### Java Script
+#### Java Script
 [Lab Tutorial: Building an API frontend](https://web.microsoftstream.com/video/63704d51-e829-4da9-ab3d-ae73b71ee8f2)
 
 [jQuery: POST](https://api.jquery.com/jquery.post/)
@@ -69,7 +69,7 @@
 
 [Stack Overflow: External Javascript File](https://stackoverflow.com/questions/14711552/external-javascript-file-is-not-getting-added-when-running-on-flask)
 
-### HTML & CSS
+#### HTML & CSS
 [Lab Tutorial: Building an API frontend](https://web.microsoftstream.com/video/63704d51-e829-4da9-ab3d-ae73b71ee8f2)
 
 [jQuery](https://code.jquery.com/)
