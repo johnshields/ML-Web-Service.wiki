@@ -14,11 +14,11 @@
 ## Train Model
 [Keras: Introduction to Keras for Engineers](https://keras.io/getting_started/intro_to_keras_for_engineers/)
 
-[Lab tutorial: Keras Explained](https://web.microsoftstream.com/video/bf7aaf56-d65f-47fb-aec9-e0c2af49534a?referrer=https:%2F%2Flearnonline.gmit.ie%2F)
+[Lab Tutorial: Keras Explained](https://web.microsoftstream.com/video/bf7aaf56-d65f-47fb-aec9-e0c2af49534a?referrer=https:%2F%2Flearnonline.gmit.ie%2F)
 
-[Lab tutorial: Regression in keras](https://web.microsoftstream.com/video/8ceee222-ebdf-4234-b05b-9090155f1747)
+[Lab Tutorial: Regression in keras](https://web.microsoftstream.com/video/8ceee222-ebdf-4234-b05b-9090155f1747)
 
-[Lab tutorial: Assignment Workshop @ 32:00](https://web.microsoftstream.com/video/ed1d0b97-441b-4e60-9ecf-b2e775d6bb7c)
+[Lab Tutorial: Assignment Workshop @ 32:00](https://web.microsoftstream.com/video/ed1d0b97-441b-4e60-9ecf-b2e775d6bb7c)
 
 [Power Production Data Set](https://raw.githubusercontent.com/ianmcloughlin/2020A-machstat-project/master/dataset/powerproduction.csv)
 
@@ -37,12 +37,12 @@
 [Machine Learning Mastery: Display Deep Learning Model Training History in Keras](https://machinelearningmastery.com/display-deep-learning-model-training-history-in-keras/)
 
 ## Web Service 
-##### Flask App
+### Flask App
 [Flask: A Minimal Application](https://flask.palletsprojects.com/en/1.1.x/quickstart/#a-minimal-application)
 
-[Lab tutorial: Beginning with Flask](https://web.microsoftstream.com/video/05d8b607-56c3-44a8-9539-c940257e43d8?referrer=https:%2F%2Flearnonline.gmit.ie%2F)
+[Lab Tutorial: Beginning with Flask](https://web.microsoftstream.com/video/05d8b607-56c3-44a8-9539-c940257e43d8?referrer=https:%2F%2Flearnonline.gmit.ie%2F)
 
-[Lab tutorial: Building an API frontend](https://web.microsoftstream.com/video/63704d51-e829-4da9-ab3d-ae73b71ee8f2)
+[Lab Tutorial: Building an API frontend](https://web.microsoftstream.com/video/63704d51-e829-4da9-ab3d-ae73b71ee8f2)
 
 [Flask: HTTP methods](https://pythonbasics.org/flask-http-methods/)
 
@@ -54,10 +54,10 @@
 
 [Python Examples: Python List to JSON](https://pythonexamples.org/python-list-to-json/)
 
-[Stack Overflow:  strip out the '[[ ]]' from A JSON string](https://stackoverflow.com/questions/16615444/take-off-from-json-string)
+[Stack Overflow:  Strip out square brackets from a JSON string](https://stackoverflow.com/questions/16615444/take-off-from-json-string)
 
 ### Java Script
-[Lab tutorial: Building an API frontend](https://web.microsoftstream.com/video/63704d51-e829-4da9-ab3d-ae73b71ee8f2)
+[Lab Tutorial: Building an API frontend](https://web.microsoftstream.com/video/63704d51-e829-4da9-ab3d-ae73b71ee8f2)
 
 [jQuery: POST](https://api.jquery.com/jquery.post/)
 
@@ -70,7 +70,7 @@
 [Stack Overflow: External Javascript File](https://stackoverflow.com/questions/14711552/external-javascript-file-is-not-getting-added-when-running-on-flask)
 
 ### HTML & CSS
-[Lab tutorial: Building an API frontend](https://web.microsoftstream.com/video/63704d51-e829-4da9-ab3d-ae73b71ee8f2)
+[Lab Tutorial: Building an API frontend](https://web.microsoftstream.com/video/63704d51-e829-4da9-ab3d-ae73b71ee8f2)
 
 [jQuery](https://code.jquery.com/)
 
