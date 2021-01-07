@@ -68,7 +68,11 @@ $ set FLASK_APP=web_service.py && python -m flask run
 ```
 * Running on http://127.0.0.1:5000/
 
-##### Docker Image
+## Docker Image
+### Requirements
+* [Docker Desktop](https://www.docker.com/get-started)
+##### Run the Docker Image:
+Open the repository directory in Command-Line and enter:
 ```cmd
 $ docker run -d -p 5000:5000 model_playground
 ```
