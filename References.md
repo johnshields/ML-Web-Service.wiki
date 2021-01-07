@@ -77,3 +77,6 @@
 [Python How: Add CSS to Flask Website](https://pythonhow.com/add-css-to-flask-website/)
 
 [jQuery Script](https://code.jquery.com/jquery-3.5.1.min.js)
+
+#### Docker
+[Lab Tutorial: Dockerfiles](https://web.microsoftstream.com/video/03bfee62-fdeb-4dbe-a7d2-393d1aa40b66)
