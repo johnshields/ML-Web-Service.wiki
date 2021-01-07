@@ -52,6 +52,14 @@ $ jupyter notebook
 ```cmd
 $ pip install -U Flask
 ```
+* Tensorflow
+```cmd
+$ pip install tensorflow
+```
+* NumPy
+```cmd
+$ pip install NumPy
+```
 ##### Run the Web Service:
 Open the repository directory in Command-Line and enter:
 ```cmd
