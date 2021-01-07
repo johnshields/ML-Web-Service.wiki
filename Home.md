@@ -59,3 +59,8 @@ $ cd project_files\web_service
 $ set FLASK_APP=web_service.py && python -m flask run
 ```
 * Running on http://127.0.0.1:5000/
+
+##### Docker Container
+```cmd
+$ docker run -d -p 5000:5000 model_playground
+```
