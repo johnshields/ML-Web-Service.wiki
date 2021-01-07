@@ -37,6 +37,7 @@
 [Machine Learning Mastery: Display Deep Learning Model Training History in Keras](https://machinelearningmastery.com/display-deep-learning-model-training-history-in-keras/)
 
 ## Web Service 
+##### Flask App
 [Flask: A Minimal Application](https://flask.palletsprojects.com/en/1.1.x/quickstart/#a-minimal-application)
 
 [Lab tutorial: Beginning with Flask](https://web.microsoftstream.com/video/05d8b607-56c3-44a8-9539-c940257e43d8?referrer=https:%2F%2Flearnonline.gmit.ie%2F)
@@ -46,3 +47,33 @@
 [Flask: HTTP methods](https://pythonbasics.org/flask-http-methods/)
 
 [KDnuggets: Machine Learniung Web App](https://www.kdnuggets.com/2020/05/build-deploy-machine-learning-web-app.html)
+
+[Tensorflow Keras: Load Model](https://www.tensorflow.org/api_docs/python/tf/keras/models/load_model)
+
+[Stack Overflow: Sending a form array to Flask](https://stackoverflow.com/questions/24808660/sending-a-form-array-to-flask)
+
+[Python Examples: Python List to JSON](https://pythonexamples.org/python-list-to-json/)
+
+[Stack Overflow:  strip out the '[[ ]]' from A JSON string](https://stackoverflow.com/questions/16615444/take-off-from-json-string)
+
+### Java Script
+[Lab tutorial: Building an API frontend](https://web.microsoftstream.com/video/63704d51-e829-4da9-ab3d-ae73b71ee8f2)
+
+[jQuery: POST](https://api.jquery.com/jquery.post/)
+
+[Stack Overflow: JQuery: ajax() success, error](https://tinyurl.com/y39o626z)
+
+[W3Schools: jQuery load() Method](https://www.w3schools.com/jquery/jquery_ajax_load.asp)
+
+[jQuery Ajax File Upload](https://stackoverflow.com/questions/2320069/jquery-ajax-file-upload)
+
+[Stack Overflow: External Javascript File](https://stackoverflow.com/questions/14711552/external-javascript-file-is-not-getting-added-when-running-on-flask)
+
+### HTML & CSS
+[Lab tutorial: Building an API frontend](https://web.microsoftstream.com/video/63704d51-e829-4da9-ab3d-ae73b71ee8f2)
+
+[jQuery](https://code.jquery.com/)
+
+[Python How: Add CSS to Flask Website](https://pythonhow.com/add-css-to-flask-website/)
+
+[jQuery Script](https://code.jquery.com/jquery-3.5.1.min.js)
