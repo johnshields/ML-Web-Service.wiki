@@ -24,13 +24,9 @@ View the Jupyter Notebook [here](https://github.com/johnshields/EMT_PROJECT/blob
 
 ### Requirements
 * [Python](https://www.python.org/downloads/) 
-  - with [PIP/Anaconda](https://docs.anaconda.com/anaconda/install/)
+  - with [PIP](https://pypi.org/project/mcculw/)
 * [Jupyter Notebook](https://jupyter.org/install)
 
-##### Install with conda
-```cmd
-$ conda install -c conda-forge notebook
-```
 ##### Install with pip
 ```cmd
 $ pip install notebook
@@ -46,7 +42,7 @@ $ jupyter notebook
 ## How to run the Web Service:
 ### Requirements
 * [Python](https://www.python.org/downloads/) 
-  - with [PIP/Anaconda](https://docs.anaconda.com/anaconda/install/)
+  - with [PIP](https://pypi.org/project/mcculw/)
 
 * Flask
 ```cmd
