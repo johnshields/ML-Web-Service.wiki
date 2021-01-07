@@ -16,7 +16,7 @@ Create a web service that uses machine learning to make predictions based on the
 ***
 
 # Run the Project
-## How to run Jupyter Notebook:
+## How to run the Jupyter Notebook:
 ### From Github
 View the Jupyter Notebook [here](https://github.com/johnshields/EMT_PROJECT/blob/main/project_files/train-model/train-model.ipynb). All the cells should run automatically.
 ***
@@ -28,23 +28,34 @@ View the Jupyter Notebook [here](https://github.com/johnshields/EMT_PROJECT/blob
 * [Jupyter Notebook](https://jupyter.org/install)
 
 ##### Install with conda
-```bash
-conda install -c conda-forge notebook
+```cmd
+$ conda install -c conda-forge notebook
 ```
 ##### Install with pip
-```bash
-pip install notebook
+```cmd
+$ pip install notebook
 ```
 ##### Run the Jupyter Notebook:
 Open the repository directory in Command-Line and enter:
-```bash
-jupyter notebook
+```cmd
+$ cd project_files\train_model
+$ jupyter notebook
 ```
 ***
 
-## How to run the web service:
-```py
-$ set FLASK_APP=web-service.py 
-$ python -m flask run
- * Running on http://127.0.0.1:5000/
- ```
+## How to run the Web Service:
+### Requirements
+* [Python](https://www.python.org/downloads/) 
+  - with [PIP/Anaconda](https://docs.anaconda.com/anaconda/install/)
+
+* Flask
+```cmd
+$ pip install -U Flask
+```
+##### Run the Web Service:
+Open the repository directory in Command-Line and enter:
+```cmd
+$ cd project_files\web_service
+$ set FLASK_APP=web_service.py && python -m flask run
+```
+* Running on http://127.0.0.1:5000/
