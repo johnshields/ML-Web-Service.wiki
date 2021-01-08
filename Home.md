@@ -3,7 +3,7 @@
 
 A wiki for the main assignment in Emerging Technologies...
 
-## Assignment Brief
+# Assignment Brief
 ### Overview:
 Create a web service that uses machine learning to make predictions based on the powerproduction [Data Set](https://raw.githubusercontent.com/ianmcloughlin/2020A-machstat-project/master/dataset/powerproduction.csv).
 ### Requirements:
@@ -15,6 +15,12 @@ Create a web service that uses machine learning to make predictions based on the
     -  Dockerfile to build and run the web service in a container.
 ***
 
+# Develop Environment 
+* OS Name: Microsoft Windows 10 
+* [Python 3.8](https://www.python.org/downloads/) 
+* Jupyter Notebook
+* PyCharm 2020.3.2 (Professional Edition)
+
 # Run the Project
 ## How to run the Jupyter Notebook:
 ### From Github
@@ -23,7 +29,12 @@ View the Jupyter Notebook [here](https://github.com/johnshields/EMT_PROJECT/blob
 ### From Jupyter Notebook
 
 ### Requirements
-* [Python](https://www.python.org/downloads/) 
+* [Git](https://git-scm.com/downloads)
+Open a directory of your choice in Command-Line and enter:
+```cmd
+$ git clone https://github.com/johnshields/EMT_PROJECT
+ ```
+* [Python 3.8 (works with Tensorflow)](https://www.python.org/downloads/) 
   - with [PIP](https://pypi.org/project/mcculw/)
 * [Jupyter Notebook](https://jupyter.org/install)
 
@@ -41,14 +52,19 @@ $ jupyter notebook
 
 ## How to run the Web Service:
 ### Requirements
-* [Python](https://www.python.org/downloads/) 
+* [Git](https://git-scm.com/downloads)
+Open a directory of your choice in Command-Line and enter:
+```cmd
+$ git clone https://github.com/johnshields/EMT_PROJECT
+ ```
+* [Python 3.8 (works with Tensorflow)](https://www.python.org/downloads/) 
   - with [PIP](https://pypi.org/project/mcculw/)
 
 * Flask
 ```cmd
 $ pip install -U Flask
 ```
-* Tensorflow
+* Tensorflow 2.4.0
 ```cmd
 $ pip install tensorflow
 ```
@@ -66,6 +82,11 @@ $ set FLASK_APP=web_service.py && python -m flask run
 
 ## Docker Image
 ### Requirements
+* [Git](https://git-scm.com/downloads)
+Open a directory of your choice in Command-Line and enter:
+```cmd
+$ git clone https://github.com/johnshields/EMT_PROJECT
+ ```
 * [Docker Desktop](https://www.docker.com/get-started)
 ##### Build and Run the Docker Image:
 Open the repository directory in Command-Line and enter:
