@@ -30,6 +30,7 @@ View the Jupyter Notebook [here](https://github.com/johnshields/EMT_PROJECT/blob
 
 ### Requirements
 * [Git](https://git-scm.com/downloads)
+
 Open a directory of your choice in Command-Line and enter:
 ```cmd
 $ git clone https://github.com/johnshields/EMT_PROJECT
@@ -53,6 +54,7 @@ $ jupyter notebook
 ## How to run the Web Service:
 ### Requirements
 * [Git](https://git-scm.com/downloads)
+
 Open a directory of your choice in Command-Line and enter:
 ```cmd
 $ git clone https://github.com/johnshields/EMT_PROJECT
@@ -83,6 +85,7 @@ $ set FLASK_APP=web_service.py && python -m flask run
 ## Docker Image
 ### Requirements
 * [Git](https://git-scm.com/downloads)
+
 Open a directory of your choice in Command-Line and enter:
 ```cmd
 $ git clone https://github.com/johnshields/EMT_PROJECT
