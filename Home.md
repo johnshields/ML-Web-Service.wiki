@@ -15,7 +15,7 @@ Create a web service that uses machine learning to make predictions based on the
     -  Dockerfile to build and run the web service in a container.
 ***
 
-# Develop Environment 
+# Development Environment 
 * OS Name: Microsoft Windows 10 
 * [Python 3.8](https://www.python.org/downloads/) 
 * Jupyter Notebook
