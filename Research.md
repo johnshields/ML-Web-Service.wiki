@@ -48,4 +48,4 @@ It’s a technique for building a computer program that learns from data. It is 
 [![Tensorflow Neural Network](https://i.ibb.co/tDq3Kgp/Tensor-Flow-Neural-Network.jpg)](https://tinyurl.com/y2n58ojj)
 
 ***
-All References can be found [here](https://github.com/johnshields/EMT_PROJECT/wiki/References).
+All References can be found [HERE](https://github.com/johnshields/EMT_PROJECT/wiki/References).
