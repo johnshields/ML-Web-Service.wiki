@@ -27,10 +27,10 @@ The most common reason that turbines stop spinning is that the wind is not blowi
 # The Power Production Data Set
 ### Sample of the Data Set
 
-[![DataSet](https://i.ibb.co/DkFcW94/data-plot.jpg)](https://raw.githubusercontent.com/ianmcloughlin/2020A-machstat-project/master/dataset/powerproduction.csv)
+[![DataSet](https://i.ibb.co/Wxx3cYn/Power-Production-Data-Set-Sample.jpg)](https://raw.githubusercontent.com/ianmcloughlin/2020A-machstat-project/master/dataset/powerproduction.csv)
 
 ### Data Set Graph
-![Data Set Graph](https://i.ibb.co/yYvjtw5/data-plot.jpg)
+![Data Set Graph](https://i.ibb.co/DkFcW94/Data-Set-Graph.jpg)
 
 The Graph of the Dataset represents a Sigmoid. The Wind Turbine Power seems to go to 0 often. This is possibly due to the Turbine turning off if the wind is not blowing fast enough.
 
